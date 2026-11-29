@@ -53,3 +53,7 @@ En "Sobre nosotros" he quitado los sellos, he estilizado un poco la línea de ti
 
 He cambiado un poco el logo de la web
 
+IA ----------------------------------------------------
+
+He hecho varias consultas a la IA  para cumplir con los puntos que dijiste como la semántica ideal para html para saber que etiquetas deben ir dentro de cuales y que nombre deberían tener segun el contenido y para  entender más propiedades de css y como se usan.
+
